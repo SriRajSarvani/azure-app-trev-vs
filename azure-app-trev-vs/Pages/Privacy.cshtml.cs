@@ -3,11 +3,17 @@ using Microsoft.AspNetCore.Mvc.RazorPages;
 
 namespace azure_app_trev_vs.Pages
 {
-    public class PrivacyModel : PageModel
-    {
-        public void OnGet()
-        {
-        }
-    }
 
+
+    namespace azure_app_trev_vs.Pages
+    {
+        public class PrivacyModel : PageModel
+        {
+            public void OnGet()
+            {
+                throw new Exception("Testing Insight");
+            }
+        }
+
+    }
 }
